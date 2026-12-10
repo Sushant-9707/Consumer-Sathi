@@ -1,0 +1,10 @@
+{
+  "name": "ConsumerSaathi",
+  "description": "General Indian legal information chatbot providing statutory context, procedural guidance, and clear disclaimers.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
